@@ -62,8 +62,8 @@
 | Dec 25, 2023 | Optimism (EVM L2) | Private Audit | Solidity, Go | EVM Contract / L2 | Trust Security | trust, gjaldon | 1H; reentrancy vulnerability enabling double withdrawal via CrossDomainMessenger reinit |
 | Dec '23 | Rain | Collaborative Audit | Solidity | EVM Contract | Sherlock | — | — |
 | Oct 9, 2023 | Reserve Protocol (Full Codebase Audit) | Private Audit | Solidity | EVM Contract / Stablecoin | Trust Security | cccz, Holladiewaldfee, gjaldon | 2H, ~4M; H-2: misconfigured price feed pricing wBTC at ~$1; H-4: missed reward tokens in Curve Gauge |
+| June 8, 2023 | Curvance (Cross-chain Lending & Borrowing) | Collaborative Audit | Solidity | EVM Contract / Lending | Trust Security | trust, zachobront, gjaldon (only report writing) | ~140 total issues; large complex codebase with low test coverage |
 | May 15, 2023 | TimeswapV2 (Oracle-less Lending & Borrowing) | Private Audit | Solidity | EVM Contract / Lending | Trust Security | jeiwan, gjaldon | 1H, 1M (personal); 5 additional issues found by jeiwan |
-| Jan '23 | Curvance (Cross-chain Lending & Borrowing) | Collaborative Audit | Solidity | EVM Contract / Lending | Trust Security | trust, zachobront, gjaldon | ~140 total issues; large complex codebase with low test coverage |
 | — | ModeETH (Yield Token / ETH LST on Mode) | Private Audit | Solidity | EVM Contract / Liquid Staking | Spearbit | — | Redacted (not yet public); ModeETH gets its yield from PirexEth LST on Mainnet |
 
 ---
