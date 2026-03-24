@@ -8,12 +8,12 @@
 
 | Date | Contest | Platform | Language(s) | Project Type | Payout (USDC) | Highs | Mediums | Rank |
 |------|----------|----------|-------------|--------------|--------------|-------|---------|------|
-| Apr '25 | ZetaChain Cross-Chain | Sherlock | Go, Rust, Solidity, Move, FunC | L1 Cross-chain Protocol | 93,611.78 | 3 | 9 | #1 |
+| Apr '25 | ZetaChain Cross-Chain | Sherlock | Go, Rust, Solidity, Move, FunC | Cosmos-SDK Cross-chain Protocol | 93,611.78 | 3 | 9 | #1 |
 | Feb '25 | SEDA Protocol | Sherlock | Go, Rust | Cosmos SDK Oracle Chain | 47,011.09 | 13 | 6 | #1 |
 | Oct '24 | Orderly Solana Vault Contract | Sherlock | Rust | Solana Contract / Perp DEX | 20,967.50 | 2 | 1 | #1 |
 | Sep '24 | WOOFi Swap on Solana | Sherlock | Rust | Solana Contract / DEX | 21,503.15 | 2 | 2 | #1 |
 | Sep '24 | Flayer | Sherlock | Solidity | EVM Contract / NFT AMM | 1,239.89 | 3 | 5 | #12 |
-| Aug '24 | Axelar Network | Code4rena | Solidity | EVM Contract / Cross-chain Bridge | 6,041.26 | 1 | 1 | #3 |
+| Aug '24 | Axelar Network | Code4rena | Go, Rust | Cosmos-SDK Bridge / CosmWasm Contract | 6,041.26 | 1 | 1 | #3 |
 | Jul '24 | Kwenta Staking Rewards Upgrade | Sherlock | Solidity | EVM Contract / Staking | 6,500.00 | 0 | 1 | #1 |
 | Jun '24 | Andromeda – Validator Staking ADO & Vesting ADO | Sherlock | Rust | CosmWasm Contract / Staking | 9,200.28 | 1 | 5 | #1 |
 | Apr '24 | Renzo | Code4rena | Solidity | EVM Contract / Liquid Restaking | 257.72 | 3 | 0 | #31 |
